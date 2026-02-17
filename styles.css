@@ -1,0 +1,56 @@
+body{
+    font-family: Arial, Helvetica, sans-serif;
+    background:#f4f4f4;
+    text-align:center;
+    transition:0.3s;
+}
+
+/* MODO OSCURO SOLO LETRAS */
+.dark{
+    color:white;
+}
+
+/* GRID 4 ARRIBA Y 4 ABAJO */
+.grid{
+    display:grid;
+    grid-template-columns: repeat(4, 220px);
+    gap:20px;
+    justify-content:center;
+}
+
+/* TARJETAS */
+.card{
+    padding:20px;
+    border-radius:12px;
+    box-shadow:0 5px 10px rgba(0,0,0,0.2);
+    cursor:pointer;
+    transition:0.3s;
+    font-weight:bold;
+}
+
+/* COLORES DIFERENTES */
+.card:nth-child(1){ background:#a8dadc; }
+.card:nth-child(2){ background:#ffd6a5; }
+.card:nth-child(3){ background:#caffbf; }
+.card:nth-child(4){ background:#bdb2ff; }
+.card:nth-child(5){ background:#ffadad; }
+.card:nth-child(6){ background:#fdffb6; }
+.card:nth-child(7){ background:#9bf6ff; }
+.card:nth-child(8){ background:#ffc6ff; }
+
+.card:hover{
+    transform:translateY(-5px) scale(1.04);
+}
+
+input, select{
+    margin-top:8px;
+    padding:6px;
+    border-radius:5px;
+    border:1px solid #ccc;
+}
+
+#resultado{
+    margin-top:25px;
+    font-size:18px;
+    font-weight:bold;
+}

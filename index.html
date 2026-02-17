@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title> Eventos</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+<h1>Eventos</h1>
+
+<div class="grid">
+
+    <!-- 1 CLICK -->
+    <div class="card" id="clickEvent">
+        <h3>CLICK</h3>
+        <p>Muestra un mensaje al hacer click.</p>
+    </div>
+
+    <!-- 2 DOBLE CLICK -->
+    <div class="card" id="dblEvent">
+        <h3>DOBLE CLICK</h3>
+        <p>Detecta doble clic del usuario.</p>
+    </div>
+
+    <!-- 3 CHANGE -->
+    <div class="card">
+        <h3>CAMBIAR COLOR</h3>
+        <select id="changeEvent">
+            <option value="">Selecciona color</option>
+            <option value="lightblue">Azul</option>
+            <option value="lightgreen">Verde</option>
+            <option value="lightcoral">Rojo</option>
+        </select>
+        <p>Cambia el color de fondo.</p>
+    </div>
+
+    <!-- 4 MOUSE DOWN -->
+    <div class="card" id="mouseDownEvent">
+        <h3>MOUSE DOWN</h3>
+        <p>Detecta cuando presionas el mouse.</p>
+    </div>
+
+    <!-- 5 MOUSE UP -->
+    <div class="card" id="mouseUpEvent">
+        <h3>MOUSE UP</h3>
+        <p>Detecta cuando sueltas el mouse.</p>
+    </div>
+
+    <!-- 6 MOUSE ENTER -->
+    <div class="card" id="mouseEnterEvent">
+        <h3>MOUSE ENTER</h3>
+        <p>Se activa cuando el cursor entra en la tarjeta.</p>
+    </div>
+
+    <!-- 7 MODO OSCURO -->
+    <div class="card" id="modoOscuro">
+        <h3>MODO CLARO / OSCURO</h3>
+        <p>Cambia únicamente el color del texto.</p>
+    </div>
+
+    <!-- 8 CONTADOR -->
+    <div class="card" id="contadorEvent">
+        <h3>CONTADOR</h3>
+        <p>Suma la cantidad de clicks realizados.</p>
+    </div>
+
+</div>
+
+<p id="resultado"></p>
+
+<script src="script.js"></script>
+
+</body>
+</html>
